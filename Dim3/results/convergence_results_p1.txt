@@ -1,0 +1,55 @@
+=== 3D Dirac Source Convergence Analysis Results ===
+
+Fine mesh size: 64^3
+Coarse mesh sizes: 2^3 4^3 8^3 16^3 32^3
+Exclusion radii: 0.3 0.4
+
+=== Global Convergence Rates ===
+L2 convergence rates:
+  h = 0.25, L2 error = 0.0713455, rate = 0.761012
+  h = 0.125, L2 error = 0.0368255, rate = 0.954118
+  h = 0.0625, L2 error = 0.0139563, rate = 1.39979
+  h = 0.03125, L2 error = 0.00492803, rate = 1.50183
+
+H1 semi-norm convergence rates:
+  h = 0.25, H1 error = 1.25741, rate = 0.161577
+  h = 0.125, H1 error = 1.08138, rate = 0.217584
+  h = 0.0625, H1 error = 0.823804, rate = 0.392498
+  h = 0.03125, H1 error = 0.586233, rate = 0.490828
+
+=== Convergence Rates for All Exclusion Radii ===
+
+Radius = 0.3:
+  L2 convergence rates:
+    h = 0.25, L2 error = 0.0258523, rate = 1.22604
+    h = 0.125, L2 error = 0.00838325, rate = 1.62471
+    h = 0.0625, L2 error = 0.00189874, rate = 2.14246
+    h = 0.03125, L2 error = 0.000407027, rate = 2.22185
+  H1 convergence rates:
+    h = 0.25, H1 error = 0.751091, rate = 1.03093
+    h = 0.125, H1 error = 0.373523, rate = 1.00779
+    h = 0.0625, H1 error = 0.135792, rate = 1.4598
+    h = 0.03125, H1 error = 0.0552503, rate = 1.29735
+
+Radius = 0.4:
+  L2 convergence rates:
+    h = 0.25, L2 error = 0.0182145, rate = 1.13887
+    h = 0.125, L2 error = 0.0049085, rate = 1.89173
+    h = 0.0625, L2 error = 0.0011432, rate = 2.1022
+    h = 0.03125, L2 error = 0.000244023, rate = 2.22799
+  H1 convergence rates:
+    h = 0.25, H1 error = 0.655807, rate = 1.12633
+    h = 0.125, H1 error = 0.222381, rate = 1.56024
+    h = 0.0625, H1 error = 0.0858629, rate = 1.37293
+    h = 0.03125, H1 error = 0.0355864, rate = 1.27071
+
+=== Raw Error Data ===
+Mesh sizes: 2 4 8 16 32
+Global L2 errors: 0.120908 0.0713455 0.0368255 0.0139563 0.00492803
+Global H1 errors: 1.40643 1.25741 1.08138 0.823804 0.586233
+Mesh spacing h: 0.5 0.25 0.125 0.0625 0.03125
+
+Radius 0.3 L2 errors: 0.0604746 0.0258523 0.00838325 0.00189874 0.000407027
+Radius 0.3 H1 errors: 1.53474 0.751091 0.373523 0.135792 0.0552503
+Radius 0.4 L2 errors: 0.04011 0.0182145 0.0049085 0.0011432 0.000244023
+Radius 0.4 H1 errors: 1.43165 0.655807 0.222381 0.0858629 0.0355864
